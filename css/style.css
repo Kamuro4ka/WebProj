@@ -1,0 +1,757 @@
+/* Index */
+html{
+font-size: 100%;
+}
+:root {
+--white: #fff;
+--black: #000;
+--royblue: #1e46c9;
+--indigo: #452b8c;
+--plum: #803c6e;
+--periwinkle: #718dea;
+}
+header{
+overflow: auto;
+padding-top: 1.5rem;
+padding-bottom: 1.5rem;
+padding-left: 10rem;
+padding-right: 10rem;
+border-bottom: 1px solid var(--periwinkle);
+}
+.parentlogo a:link,
+.parentlogo a:visited,
+.parentlogo a:hover,
+.parentlogo a:active {
+text-decoration: none;
+}
+.parentlogo{
+width: 15%;
+float: left;
+}
+.logopartone{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1.25rem;
+font-weight: bold;
+color: var(--black);
+}
+.logoparttwo{
+font-family: serif ;
+font-style: italic ;
+font-size: 2.25rem;
+color: var(--black);
+}
+nav{
+width: 83%;
+float: left;
+text-align: left;
+padding-top: 1rem;
+}
+nav a:link{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1.2rem;
+font-weight: bold;
+margin-left: 4.2rem;
+color: var(--black);
+text-decoration: none;
+}
+nav a:visited{
+color: var(--black);
+}
+nav a:hover{
+color: var(--black);
+text-decoration: underline;
+}
+nav a:active{
+color: var(--black);
+}
+nav a.active-page:link,
+nav a.active-page:visited{
+text-decoration: underline;
+}
+nav a#navbook:link,
+nav a#navbook:visited{
+float: right;
+color: var(--black);
+padding-top: 0.5rem;
+padding-bottom: 0.5rem;
+padding-left: 1.5rem;
+padding-right: 1.5rem;
+text-decoration: none;
+margin-top: -0.4rem;
+margin-right: 3rem;
+}
+nav a#navbook:hover{
+color: var(--black);
+text-decoration: underline;
+}
+nav a#navbook:active{
+color: var(--black);
+}
+.clear{
+clear: both;
+}
+/* visit */
+.welcomebox{
+padding-top: 5rem;
+padding-bottom: 5rem;
+padding-left: 10rem;
+padding-right: 10rem;
+color: var(--white);
+background-color: var(--indigo);
+background-image: url("../images/mainpic1.png");
+background-position: center center;
+background-repeat: no-repeat;
+}
+.welcometext{
+width: 50%;
+}
+.welcometext h1{
+font-family: serif;
+font-style: normal;
+font-size: 2.5rem;
+margin-top: 0rem;
+margin-bottom: 1rem;
+color: var(--white);
+}
+.welcometext p{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1.15rem;
+margin-top: 0rem;
+margin-bottom: 2rem;
+color: var(--white);
+text-align: left;
+}
+a.primarybutt:link,
+a.primarybutt:visited{
+font-family: sans-serif;
+font-weight: bold;
+font-size: 1rem;
+display: inline-block;
+background-color: var(--plum);
+color: var(--white);
+padding-top: 1rem;
+padding-bottom: 1rem;
+padding-left: 2rem;
+padding-right: 2rem;
+text-decoration: none;
+}
+a.primarybutt:hover{
+background-color: var(--royblue);
+color: var(--white);
+}
+a.primarybutt:active{
+background-color: var(--periwinkle);
+color: var(--black);
+}
+.introsect{
+padding-top: 4rem;
+padding-bottom: 3rem;
+padding-left: 10rem;
+padding-right: 10rem;
+}
+.introleft{
+width: 60%;
+float: left;
+}
+.introleft h2{
+font-family: serif;
+font-style: normal;
+font-size: 2rem;
+color: var(--indigo);
+margin-top: 0rem;
+margin-bottom: 1rem;
+}
+.introleft p{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1rem;
+color: var(--black);
+text-align: left;
+margin-top: 0rem;
+margin-bottom: 1rem;
+}
+.introright{
+width: 30%;
+float: right;
+padding-top: 2rem;
+}
+a.outlinebutt:link,
+a.outlinebutt:visited{
+display: block;
+border: 2px solid var(--plum);
+font-family: sans-serif;
+font-style: normal;
+font-weight: bold;
+font-size: 1rem;
+color: var(--plum);
+padding-top: 1rem;
+padding-bottom: 1rem;
+padding-left: 1.5rem;
+padding-right: 1.5rem;
+margin-bottom: 1rem;
+text-align: center;
+text-decoration: none;
+}
+a.outlinebutt:hover{
+background-color: var(--plum);
+color: var(--white);
+}
+a.outlinebutt:active{
+background-color: var(--indigo);
+color: var(--white);
+}
+.eventssec{
+padding-top: 2rem;
+padding-bottom: 4rem;
+padding-left: 10rem;
+padding-right: 10rem;
+}
+.eventssec h2{
+font-family: serif;
+font-style: normal;
+font-size: 2rem;
+color: var(--indigo);
+border-bottom: 2px solid var(--periwinkle);
+padding-bottom: 0.5rem;
+margin-top: 0rem;
+margin-bottom: 2rem;
+}
+.event{
+width: 30.6%;
+margin-right: 4%;
+float: left;
+}
+.eventlast{
+margin-right: 0rem;
+}
+.event img{
+width: 100%;
+height: auto;
+border: 1px solid var(--periwinkle);
+margin-bottom: 0.7rem;
+}
+.event h3{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1.2rem;
+color: var(--indigo);
+margin-top: 0rem;
+margin-bottom: 0.3rem;
+}
+.event p{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1rem;
+color: var(--black);
+text-align: left;
+margin-top: 0rem;
+margin-bottom: 0.8rem;
+}
+.eventdate{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1rem;
+font-weight: bold;
+color: var(--plum);
+margin-top: 0rem;
+margin-bottom: 0.6rem;
+}
+.event a:link{
+font-family: sans-serif;
+font-style: normal;
+font-weight: bold;
+color: var(--royblue);
+text-decoration: none;
+}
+.event a:visited{
+color: var(--plum);
+}
+.event a:hover{
+text-decoration: underline;
+}
+footer{
+clear: both;
+background-color: var(--indigo);
+color: var(--white);
+padding-top: 2rem;
+padding-bottom: 2rem;
+padding-left: 10rem;
+padding-right: 10rem;
+font-family: sans-serif;
+font-style: normal;
+font-size: 1rem;
+}
+footer a:link,
+footer a:visited{
+color: var(--white);
+margin-right: 2rem;
+text-decoration: underline;
+}
+footer a:hover{
+color: var(--periwinkle);
+}
+.visitmain{
+padding-top: 3rem;
+padding-bottom: 4rem;
+padding-left: 10rem;
+padding-right: 10rem;
+}
+.tablesec h1{
+font-family: serif;
+font-style: normal;
+font-size: 2.5rem;
+color: var(--indigo);
+margin-top: 0rem;
+margin-bottom: 1rem;
+}
+.tablesec p{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1rem;
+color: var(--black);
+text-align: left;
+margin-top: 0rem;
+margin-bottom: 2rem;
+}
+.visittable{
+width: 100%;
+border-collapse: collapse;
+font-family: sans-serif;
+font-style: normal;
+font-size: 1rem;
+margin-bottom: 3.5rem;
+}
+.visittable caption{
+font-family: sans-serif;
+font-weight: bold;
+font-size: 1rem;
+color: var(--plum);
+text-align: left;
+margin-bottom: 0.5rem;
+}
+.visittable thead th{
+background-color: var(--indigo);
+color: var(--white);
+text-align: left;
+padding-top: 1rem;
+padding-bottom: 1rem;
+padding-left: 1rem;
+padding-right: 1rem;
+border: 1px solid var(--indigo);
+}
+.visittable tbody th,
+.visittable tbody td{
+padding-top: 0.8rem;
+padding-bottom: 0.8rem;
+padding-left: 1rem;
+padding-right: 1rem;
+border: 1px solid var(--periwinkle);
+color: var(--black);
+vertical-align: middle;
+}
+.visittable tbody th{
+background-color: var(--white);
+color: var(--indigo);
+text-align: left;
+}
+.visittable tfoot td{
+background-color: var(--plum);
+color: var(--white);
+font-size: 1rem;
+padding-top: 0.75rem;
+padding-bottom: 0.75rem;
+padding-left: 1rem;
+padding-right: 1rem;
+border: 1px solid var(--plum);
+}
+.visitinfoleft{
+width: 55%;
+float: left;
+}
+.visitinforight{
+width: 38%;
+float: right;
+padding-top: 1.5rem;
+padding-bottom: 1.5rem;
+padding-left: 1.5rem;
+padding-right: 1.5rem;
+border: 1px solid var(--periwinkle);
+}
+.visitinfo h2{
+font-family: serif;
+font-style: normal;
+font-size: 1.5rem;
+color: var(--indigo);
+margin-top: 0rem;
+margin-bottom: 1rem;
+}
+.visitinfo p{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1rem;
+color: var(--black);
+text-align: left;
+margin-top: 0rem;
+margin-bottom: 0.7rem;
+}
+.visitinforight a:link{
+color: var(--royblue);
+font-weight: bold;
+text-decoration: none;
+}
+.visitinforight a:visited{
+color: var(--plum);
+}
+.visitinforight a:hover{
+text-decoration: underline;
+}
+.visitinforight a.primarybutt:link,
+.visitinforight a.primarybutt:visited{
+color: var(--white);
+margin-top: 0.5rem;
+text-decoration: none;
+}
+/* Site Map */
+.mapmain{
+padding-top: 3rem;
+padding-bottom: 4rem;
+padding-left: 10rem;
+padding-right: 10rem;
+}
+.sitemapsec h1{
+font-family: serif;
+font-style: normal;
+font-size: 2.5rem;
+color: var(--indigo);
+margin-top: 0rem;
+margin-bottom: 1.5rem;
+}
+.sitemapsec h2{
+font-family: serif;
+font-style: normal;
+font-size: 1.5rem;
+color: var(--indigo);
+margin-top: 2.5rem;
+margin-bottom: 1rem;
+}
+.listmap{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1rem;
+color: var(--black);
+list-style-type: square;
+padding-left: 1.5rem;
+}
+.listmap ul{
+list-style-type: circle;
+padding-left: 1.7rem;
+margin-top: 0.3rem;
+margin-bottom: 0.5rem;
+}
+.listmap a:link{
+color: var(--royblue);
+font-weight: bold;
+text-decoration: none;
+}
+.listmap a:visited{
+color: var(--plum);
+}
+.listmap a:hover{
+text-decoration: underline;
+}
+/* Booking */
+.bookmain{
+padding-top: 3rem;
+padding-bottom: 4rem;
+padding-left: 10rem;
+padding-right: 10rem;
+}
+.booksec h1{
+font-family: serif;
+font-style: normal;
+font-size: 2.5rem;
+color: var(--indigo);
+margin-top: 0rem;
+margin-bottom: 1rem;
+}
+.booksec p{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1rem;
+color: var(--black);
+text-align: left;
+margin-top: 0rem;
+margin-bottom: 2rem;
+}
+.bookform{
+width: 70%;
+font-family: sans-serif;
+font-style: normal;
+font-size: 1rem;
+}
+.bookform fieldset{
+border: 1px solid var(--periwinkle);
+padding-top: 1.5rem;
+padding-bottom: 1.5rem;
+padding-left: 1.5rem;
+padding-right: 1.5rem;
+margin-bottom: 2rem;
+}
+.bookform legend{
+font-family: serif;
+font-weight: bold;
+font-size: 1.2rem;
+color: var(--indigo);
+padding-left: 0.5rem;
+padding-right: 0.5rem;
+}
+.bookform label{
+display: block;
+font-weight: bold;
+color: var(--black);
+margin-top: 1rem;
+margin-bottom: 0.5rem;
+}
+.bookform label.linelabel{
+display: inline;
+margin-left: 0.5rem;
+}
+.formlable{
+font-weight: bold;
+color: var(--black);
+margin-top: 1.2rem;
+margin-bottom: 0.5rem;
+}
+.groupofoptions{
+margin-bottom: 1rem;
+}
+.forminput{
+width: 95%;
+font-family: sans-serif;
+font-size: 1rem;
+color: var(--black);
+background-color: var(--white);
+border: 1px solid var(--periwinkle);
+padding-top: 0.5rem;
+padding-bottom: 0.5rem;
+padding-left: 1rem;
+padding-right: 1rem;
+}
+.forminput:focus{
+border: 2px solid var(--royblue);
+}
+.formbuttons{
+margin-top: 1rem;
+}
+.subbutt{
+font-family: sans-serif;
+font-weight: bold;
+font-size: 1rem;
+background-color: var(--plum);
+color: var(--white);
+border: none;
+padding-top: 1rem;
+padding-bottom: 1rem;
+padding-left: 2rem;
+padding-right: 2rem;
+margin-right: 1rem;
+}
+.resbutt{
+font-family: sans-serif;
+font-weight: bold;
+font-size: 1rem;
+background-color: var(--white);
+color: var(--plum);
+border: 2px solid var(--plum);
+padding-top: 1rem;
+padding-bottom: 1rem;
+padding-left: 2rem;
+padding-right: 2rem;
+}
+.subbutt:hover{
+background-color: var(--royblue);
+}
+.resbutt:hover {
+background-color: var(--indigo);
+border: 2px solid var(--indigo);
+color: var(--white);
+}
+/* Exhibitions  */
+.exhmain{
+padding-top: 3rem;
+padding-bottom: 4rem;
+padding-left: 10rem;
+padding-right: 10rem;
+}
+.exhsec h1{
+font-family: serif;
+font-style: normal;
+font-size: 2.5rem;
+color: var(--indigo);
+margin-top: 0rem;
+margin-bottom: 1rem;
+}
+.exhsec p{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1rem;
+color: var(--black);
+text-align: left;
+margin-top: 0rem;
+margin-bottom: 2rem;
+}
+.exhtext p{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1rem;
+color: var(--black);
+text-align: left;
+margin-top: 0rem;
+margin-bottom: 1.5rem;
+}
+.exhite{
+border-bottom: 2px solid var(--periwinkle);
+padding-bottom: 2.5rem;
+margin-bottom: 2.5rem;
+}
+.exhtext{
+width: 56%;
+float: left;
+}
+.exhtext h2{
+font-family: serif;
+font-style: normal;
+font-size: 1.5rem;
+color: var(--indigo);
+margin-top: 0rem;
+margin-bottom: 1rem;
+}
+.exhitelast{
+border-bottom: none;
+padding-bottom: 0rem;
+margin-bottom: 0rem;
+}
+.exhphoto figcaption{
+font-family: sans-serif;
+font-style: italic;
+font-size: 1rem;
+color: var(--plum);
+text-align: center;
+margin-top: 0.5rem;
+}
+.exhphoto{
+width: 38%;
+float: left;
+margin-top: 0rem;
+margin-bottom: 0rem;
+margin-left: 0rem;
+margin-right: 2.5rem;
+border: 1px solid var(--periwinkle);
+padding-top: 0.5rem;
+padding-bottom: 0.5rem;
+padding-left: 0.5rem;
+padding-right: 0.5rem;
+background-color: var(--white);
+}
+.exhphoto img{
+width: 100%;
+height: auto;
+}
+/* History */
+.histmain{
+padding-top: 3rem;
+padding-bottom: 4rem;
+padding-left: 10rem;
+padding-right: 10rem;
+}
+.histsec h1{
+font-family: serif;
+font-style: normal;
+font-size: 2.5rem;
+color: var(--indigo);
+margin-top: 0rem;
+margin-bottom: 1rem;
+}
+.histsec h2{
+font-family: serif;
+font-style: normal;
+font-size: 1.5rem;
+color: var(--indigo);
+margin-top: 2rem;
+margin-bottom: 1rem;
+}
+.histlead{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1.1rem;
+font-weight: bold;
+color: var(--plum);
+text-align: left;
+margin-top: 0rem;
+margin-bottom: 2rem;
+}
+.histsec p{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1rem;
+color: var(--black);
+text-align: left;
+margin-top: 0rem;
+margin-bottom: 1rem;
+}
+.histphoto{
+width: 42%;
+float: right;
+margin-top: 0.5rem;
+margin-bottom: 1.5rem;
+margin-left: 2rem;
+margin-right: 0rem;
+border: 1px solid var(--periwinkle);
+padding-top: 0.5rem;
+padding-bottom: 0.5rem;
+padding-left: 0.5rem;
+padding-right: 0.5rem;
+background-color: var(--white);
+}
+.histphoto img{
+width: 100%;
+height: auto;
+}
+.histphoto figcaption{
+font-family: sans-serif;
+font-style: italic;
+font-size: 1rem;
+color: var(--plum);
+text-align: center;
+margin-top: 0.5rem;
+}
+.histphoto figcaption a:link{
+color: var(--royblue);
+text-decoration: underline;
+}
+.histphoto figcaption a:visited{
+color: var(--plum);
+}
+.histlist{
+font-family: sans-serif;
+font-style: normal;
+font-size: 1rem;
+color: var(--black);
+padding-left: 1.5rem;
+margin-bottom: 2rem;
+}
+.histlinks a:link{
+color: var(--royblue);
+font-weight: bold;
+text-decoration: none;
+}
+.histlinks a:visited{
+color: var(--plum);
+}
+.histlinks a:hover{
+text-decoration: underline;
+}
+/*end  */

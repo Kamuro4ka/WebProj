@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Book tour</title>
+    <meta charset='utf-8'>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body id="top">
+<header>
+<div class="parentlogo">
+<a href="index.html">
+ <span class="logopartone">Kerry county</span><br>
+ <span class="logoparttwo">museum</span>
+</a>
+</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="exhibitions.html">Exhibitions</a>
+<a href="history.html">History</a>
+<a href="visit.html">Visit plan</a>
+<a href="sitemap.html">Site Map</a>
+<a href="booking.html" id="navbook" class="active-page">Book Tour</a>
+</nav>
+</header>
+<main class="bookmain">
+  <article class="booksec">
+    <h1>Book a Guided Tour</h1>
+    <p>Reserve a guided gallery tour, group visit, or school workshop at Kerry County Museum in Tralee. Please complete the form below and our team will confirm your booking by email</p>
+        <form action="mailto:T00263692@mymtu.ie" method="post" enctype="text/plain" class="bookform"> 
+            <fieldset>
+                <legend>Visitor contact Details</legend>
+                    <label for="fullname">Full Name *</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="James O'Connor" required>
+                    <label for="visitoremail">Your Email Address *</label>
+                    <input type="email" id="visitoremail" name="visitoremail" placeholder="eg1234@gmail.com" required>
+                    <label for="visitorphone">Phone Number *</label>
+                    <input type="tel" id="visitorphone" name="visitorphone" placeholder="+353 87 444 6767" required>
+            </fieldset>
+            <fieldset>
+                <legend>Tour Selection</legend>
+                    <label for="tourtype">Choose a Tour:</label>
+                    <select id="tourtype" name="tourtype">
+                        <option value="fullmuseum">Full Museum Highlights Tour - 120 mins</option>
+                        <option value="schoolwork">School group workshop</option>
+                        <option value="medievaltralle">Medieval Tralee 1450 - 60 mins</option>
+                    </select>
+                    <label for="datetour">Preferred Date *</label>
+                    <input type="date" id="datetour" name="datetour" required>
+                    <label for="sizegroup">Number of Visitors</label>
+                    <input type="number" id="sizegroup" name="sizegroup" min="1" max="20" value="1">
+                <p class="formlable">Preferred Time Slot: </p>
+                <div class="groupofoptions">
+                    <input type="radio" id="morning" name="timeslot" value="morning" checked>
+                    <label for="morning" class="linelabel">Morning session - 10:30 am</label><br>
+                    <input type="radio" id="afternoon" name="timeslot" value="afternoon">
+                    <label for="afternoon" class="linelabel">Afternoon session - 14:30 pm</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Additional Requirements</legend>
+            <p class="formlable">Extra services</p>
+            <div class="groupofoptions">
+                    <input type="checkbox" id="wheelchair" name="services" value="wheelchair">
+                    <label for="wheelchair" class="linelabel">Receive complimentary wheelchair or lift assistance</label><br>
+                    <input type="checkbox" id="audioguide" name="services" value="audioguide">
+                    <label for="audioguide" class="linelabel">Include Audio Guide - &euro;2 per person</label>
+            </div>
+                    <label for="docgroup">Please upload Student ID or School Group letter:</label>
+                    <input type="file" id="docgroup" name="docgroup">
+                    <label for="notes">Please enter your request and questions:</label>
+                    <textarea id="notes" name="notes" rows="5" placeholder="Let know about age groups, accessibility needs, or some exhibitions which you wish to see!"></textarea>
+            </fieldset>
+            <div class="formbuttons">
+                    <input type="submit" value="booking submit" class="subbutt">
+                    <input type="reset" value="clear form" class="resbutt">
+            </div>
+        </form>
+  </article>
+</main>
+<footer>
+    <a href="#top">Back to top</a>
+    <a href="index.html">Home Page</a>
+    <a href="sitemap.html">Site Map</a>
+    <a href="mailto:T00263692@mymtu.ie">mail us</a>
+        <p>Kerry County Museum, Ashe Memorial Hall, Denny Street, Tralee, Co. Kerry, V92CXE3 | Tel: + 353 (0) 66 712 7777 | &copy; 2026</p>
+</footer>
+  </body>
+</html>
